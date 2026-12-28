@@ -1,0 +1,1 @@
+(()=>{if(!window.katex)return;document.querySelectorAll('[data-tex]').forEach(el=>{katex.render(el.dataset.tex,el,{displayMode:el.classList.contains('physics-equation'),throwOnError:false,output:'htmlAndMathml',trust:false});});})();
